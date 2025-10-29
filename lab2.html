@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab Exercise 2 - Personal Profile Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #6845a0;
+        }
+        header, nav, section, article, footer {
+            margin-bottom: 20px;
+            padding: 15px;
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 0 5px rgba(0,0,0,0.1);
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+        table, th, td {
+            border: 1px solid #ccc;
+        }
+        th, td {
+            padding: 10px;
+            text-align: left;
+        }
+        form label {
+            display: block;
+            margin-top: 10px;
+        }
+        input[type="text"], input[type="email"] {
+            width: 60%;
+            padding: 5px;
+        }
+        input[type="submit"] {
+            margin-top: 15px;
+            background-color: #a0458f;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            cursor: pointer;
+        }
+        input[type="submit"]:hover {
+            background-color: #a0458f;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>My Personal Profile Page</h1>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Profile</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <section>
+        <article>
+            <h2>About Me</h2>
+            <table>
+                <tr>
+                    <th>Name</th>
+                    <td>Nurain Nazirah</td>
+                </tr>
+                <tr>
+                    <th>Age</th>
+                    <td>21</td>
+                </tr>
+                <tr>
+                    <th>Occupation</th>
+                    <td>Student</td>
+                </tr>
+            </table>
+        </article>
+
+        <article>
+            <h2>Contact Form</h2>
+            <form action="#" method="post">
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label>Gender:</label><br>
+                <input type="radio" name="gender" value="Male">Male
+                <input type="radio" name="gender" value="Female">Female<br><br>
+            
+
+                <label>Favorite Hobbies:</label><br>
+                <input type="checkbox" name="hobby" value="Chinese drama"> Watching Chinese Drama<br>
+                <input type="checkbox" name="hobby" value="Music"> Listening To Music<br>
+                <input type="checkbox" name="hobby" value="Video games"> Playing Video Games<br><br>
+                
+
+		<label for="color">Favourite Color:</label><br>
+		<select id="color" name="color" required>
+    			 <option value="">-- Select your favourite color --</option>
+   			 <option value="pink">Pink</option>
+    			 <option value="blue">Blue</option>
+   			 <option value="green">Green</option>
+  			 <option value="purple">Purple</option>
+    			 <option value="black">Black</option>
+                         <option value="white">White</option>
+	        </select>
+
+
+                <input type="submit" value="Submit">
+            </form>
+        </article>
+    </section>
+
+    <footer>
+        <p><i>&copy; 2025 Nurain Nazirah. All rights reserved.</i></p>
+    </footer>
+
+</body>
+</html>
